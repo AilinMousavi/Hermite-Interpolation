@@ -40,19 +40,24 @@ P_n(x)=f[t_0]+
 \prod_{j=0}^{i-1}(x-t_j)
 $$
 
-Here, \(f[t_0,\ldots,t_i]\) represents the divided differences used as polynomial coefficients.
+Here, $f[t_0,\ldots,t_i]$ represents the divided differences used as the coefficients of the interpolation polynomial.
 
 For distinct nodes, divided differences are calculated recursively:
 
 $$
-f[t_0,\ldots,t_k]=
-\frac{
-f[t_0,\ldots,t_{k-1}]
--
-f[t_1,\ldots,t_k]
-}{
-t_0-t_k
-}
+f[t_0,\ldots,t_k] = \frac{f[t_0,\ldots,t_{k-1}]-f[t_1,\ldots,t_k]}{t_0-t_k}
+$$
+
+### 3. Repeated Nodes
+
+To incorporate derivative information, interpolation nodes are repeated according to the number of available function and derivative values.
+
+For repeated nodes, the divided differences are defined as:
+
+$$
+f[\underbrace{x,\ldots,x}_{k+1}]
+=
+\frac{f^{(k)}(x)}{k!}
 $$
 
 ### 3. Repeated Nodes
