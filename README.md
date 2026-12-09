@@ -156,7 +156,33 @@ Run the tests from the project directory:
 
 ```bash
 pytest
+```## Testing
+
+A built-in testing function is included in `main.py` to verify the correctness of the interpolation implementation.
+
+The tests cover two examples:
+
+1. **Original example:** Hermite interpolation using function values and first- and second-order derivative information.
+2. **Decimal-coordinate example:** Hermite interpolation using non-integer interpolation points.
+
+For each example, the testing function:
+- Constructs the repeated-node sequence.
+- Calculates the Newton interpolation coefficients.
+- Displays the resulting interpolation polynomial.
+- Evaluates the polynomial at several points.
+- Compares the calculated results with their expected values using a numerical tolerance.
+
+### Running the Tests
+
+Execute the following command from the project directory:
+
+```bash
+python main.py --test
 ```
+
+The output displays the interpolation polynomial, evaluation results, and the status of each test.
+
+No external Python libraries are required.
 
 ## What I Learned
 
