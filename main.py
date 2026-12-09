@@ -122,6 +122,18 @@ def main():
         print("the Pn(x) = " , s)
         print(f"Pn({alpha}) is : {Value_of_alpha}")
 
-    Pn(alpha)
+    while True:
+        Pn(alpha)
+    
+        user_answer = input(
+            "Do you want to evaluate the polynomial at another point? (Yes/No): "
+        )
+    
+        if user_answer == "No":
+            break
+        elif user_answer == "Yes":
+            alpha = float(input(
+                "Please enter another point to evaluate: "
+            ))
 
 main()
