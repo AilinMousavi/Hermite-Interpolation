@@ -165,6 +165,6 @@ Through this project, I gained experience in:
 - Understanding polynomial interpolation and the mathematical foundations of Hermite interpolation.
 - Working with Newton's divided differences and repeated interpolation nodes.
 - Translating mathematical recurrence relations into recursive algorithms.
-- Implementing numerical methods in Python.
+- Implementing Hermite interpolation in Python from scratch.
 - Constructing and evaluating polynomials using computed interpolation coefficients.
 
